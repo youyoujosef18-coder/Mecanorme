@@ -65,6 +65,91 @@ header.fixed>div>a>svg{height:18px!important;transition:none!important}
 #top>.safe-inset-b span.shrink-0{font-size:9px;letter-spacing:.03em}
 }
 @media (max-width:1023px) and (max-height:500px){#top>nav{top:50%;max-height:34svh}#top>.safe-x{top:4.1rem}#top>.safe-x .mb-3{margin-bottom:.35rem}#top>.safe-x .mt-5{margin-top:.6rem}#top>.safe-x h1{font-size:1.55rem}}
+</style><style id="mn-compact">
+/* phones: compact text and buttons, so the building, the films and the 3D views stay in clear sight */
+@media (max-width:639px){
+header.fixed button{min-height:36px}
+header.fixed [role=group] button{min-width:32px;font-size:9px;min-height:34px}
+header.fixed button[aria-label]{height:38px;width:38px}
+header.fixed>div>a>svg{height:16px!important}
+
+/* first screen: words at the top, buttons at the bottom, the tower free in between */
+#top>.safe-x{top:3.9rem;bottom:8.9rem}
+#top>.safe-x>div{height:100%;display:flex;flex-direction:column;align-items:flex-start}
+#top>.safe-x .mb-3{margin-bottom:.4rem}
+#top>.safe-x .tech-label{font-size:8.5px;letter-spacing:.14em}
+#top>.safe-x h1{font-size:clamp(17px,5.3vw,23px);line-height:1.04}
+#top>.safe-x h1.text-3xl{font-size:clamp(16px,4.9vw,21px);margin-top:.35rem}
+#top>.safe-x p{font-size:11.5px;line-height:1.45;margin-top:.45rem;max-width:33ch}
+#top>.safe-x h1:not(.text-3xl)+p{max-width:none}
+#top>.safe-x .mt-5{margin-top:auto;gap:.5rem;flex-wrap:nowrap}
+#top>.safe-x dl{margin-top:.55rem;gap:.25rem 1.25rem}
+#top>.safe-x dl>div.hidden{display:none}
+#top>.safe-x dl>div:not(.hidden){display:flex;align-items:baseline;gap:.4rem}
+#top>.safe-x dt{font-size:12px}
+#top>.safe-x button.mt-4{margin-top:auto;min-height:36px;padding:0 .75rem;font-size:9.5px}
+#top>.safe-x .gap-1\.5 button{min-height:34px;min-width:38px;padding:0 .5rem}
+#top>.bottom-\[3\.1rem\]{bottom:2.45rem}
+#top>.bottom-\[3\.1rem\] .flex-col.gap-2{gap:.35rem}
+#top>.bottom-\[3\.1rem\] .overflow-x-auto button{min-height:34px;padding-left:.6rem;padding-right:.6rem;font-size:9px;letter-spacing:.07em}
+#top>.bottom-\[3\.1rem\] button[aria-expanded]{min-height:38px}
+#top>.bottom-\[3\.1rem\] button[aria-expanded] .font-display{font-size:11.5px}
+#top>.bottom-\[3\.1rem\] button[aria-expanded] .font-mono{font-size:10.5px}
+#top>.safe-inset-b>div{padding-top:.45rem;padding-bottom:.45rem}
+#top>nav{top:47%;max-height:30svh}
+#top>nav button{height:28px;min-height:28px;font-size:9px}
+
+/* main buttons */
+main a.chamfer-sm.px-7,main button.chamfer-sm.px-7{padding:.65rem .95rem;font-size:12px;min-height:40px;gap:.5rem}
+main a.chamfer-sm.px-7>span,main button.chamfer-sm.px-7>span{gap:.5rem}
+
+#top>.safe-x .mt-5>*{white-space:nowrap}
+#top>.safe-inset-b span.shrink-0{white-space:nowrap}
+@media (max-width:350px){#top>.safe-x .mt-5>*{padding:.55rem .7rem;font-size:11px}#top>.safe-inset-b span.shrink-0{font-size:8px;letter-spacing:0}}
+nav[aria-label=mobile] a{min-height:46px;padding-top:.7rem;padding-bottom:.7rem}
+nav[aria-label=mobile] .font-display{font-size:17px}
+.z-\[200\] .safe-b8 a{padding:.75rem 1rem;font-size:12px}
+
+/* the sections below */
+main section.py-24{padding-top:3.5rem;padding-bottom:3.5rem}
+main h2.font-display.uppercase{font-size:clamp(20px,6vw,25px);line-height:1.12}
+main h3.font-display{font-size:15px}
+main #demonstration .mt-14{margin-top:1.5rem;gap:1rem}
+main p.text-base,main p.text-lg{font-size:14px;line-height:1.55}
+main p.text-sm{font-size:12.5px;line-height:1.55}
+main .font-mono.text-5xl{font-size:1.75rem}
+#demonstration nav button{padding:.5rem .75rem;min-height:38px;gap:.5rem}
+#demonstration nav .font-display{font-size:11.5px}
+#demonstration .chamfer.relative.h-\[380px\]{margin-top:.9rem}
+#demonstration .grid-cols-2>button{padding:.55rem .5rem;font-size:10px;min-height:38px}
+main .h-screen .py-20{padding-top:4.6rem;padding-bottom:1rem;gap:.5rem}
+main .h-screen .mt-6{margin-top:.7rem;padding:.75rem .85rem}
+main .h-screen .text-2xl{font-size:15px;margin-top:.4rem}
+main .h-screen p.text-sm{margin-top:.25rem;min-height:2.4rem;font-size:12px}
+
+/* Osmose */
+.ro-hero__h{font-size:1.45rem!important}
+.ro-hero__p{font-size:.85rem!important}
+.ro-entry__h{font-size:1.1rem!important}
+.ro-entry__d{font-size:.83rem!important;line-height:1.55!important}
+.ro-chips li{font-size:.7rem!important;padding-top:.25rem!important;padding-bottom:.25rem!important}
+.ro-sheet__panel{font-size:.78rem!important}
+.ro-peak__h{font-size:1.35rem!important}
+.ro-peak__line{font-size:.82rem!important}
+.ro-close__h{font-size:1.5rem!important}
+.ro-close__p{font-size:.88rem!important}
+.ro-water__h{font-size:1.1rem!important}
+.ro-water__intro,.ro-seg span{font-size:.8rem!important}
+.ro-btn{font-size:.72rem!important;min-height:40px!important;padding:.6rem .95rem!important}
+
+/* Réalisations */
+.pj-h1{font-size:1.35rem!important}
+.pj-intro,.pj-scope__step p{font-size:.84rem!important;line-height:1.5!important}
+.pj-plate__name{font-size:1.02rem!important}
+.pj-scope__step h3{font-size:1rem!important}
+.pj-hush__line,.pj-refs__count .sc-nums{font-size:1.35rem!important}
+.pj-cta{font-size:.74rem!important;min-height:40px!important;padding:.6rem .95rem!important}
+}
 </style>
 <div id="mn-root"></div>
 <script>

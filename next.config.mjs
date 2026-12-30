@@ -13,6 +13,14 @@ const nextConfig = {
       ],
     };
   },
+  // one address per page: /, /realisations, /osmose-inverse
+  async redirects() {
+    return [
+      { source: '/index.html', destination: '/', permanent: true },
+      { source: '/realisations.html', destination: '/realisations', permanent: true },
+      { source: '/osmose-inverse.html', destination: '/osmose-inverse', permanent: true },
+    ];
+  },
   async headers() {
     return [
       {
